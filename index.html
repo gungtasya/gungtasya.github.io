@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>tasya</title>
+<title>Tasya Indira (gungtasya)</title>
 <script>
 /* Always show the newest upload. GitHub lets browsers keep this page for 10 minutes, so on every visit
    we ask the server when index.html last changed, and if this copy is older we fetch the new one and reload. */
 (function(){
-  if(!/\.github\.io$/.test(location.hostname)||!window.fetch) return;   /* only GitHub needs this, Vercel always sends the newest */
+  if(!/(\.github\.io|(^|\.)gungtasya\.com)$/.test(location.hostname)||!window.fetch) return;   /* only on the real site, not while testing */
   var mine=Date.parse(document.lastModified), busy=false;
   function check(){
     if(busy) return; busy=true;
@@ -26,8 +26,110 @@
   document.addEventListener('visibilitychange',function(){if(!document.hidden) check();});
 })();
 </script>
-<meta name="description" content="hi, it's tasya. find me here.">
-<meta property="og:title" content="tasya">
+<!-- for google, bing, ai search and link previews. Nobody sees this on the page. Changed job, city or a link? Update it here -->
+<meta name="description" content="hi, it's tasya indira (gungtasya) from bali. my photo dump, videos, art, playlists and pins, all on one little shelf.">
+<meta name="author" content="Tasya Indira">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://gungtasya.com/">
+<meta property="og:type" content="profile">
+<meta property="profile:first_name" content="Tasya">
+<meta property="profile:last_name" content="Indira">
+<meta property="profile:username" content="gungtasya">
+<meta property="og:site_name" content="Tasya Indira">
+<meta property="og:title" content="Tasya Indira (gungtasya)">
+<meta property="og:description" content="hi, it's tasya indira (gungtasya) from bali. my photo dump, videos, art, playlists and pins, all on one little shelf.">
+<meta property="og:url" content="https://gungtasya.com/">
+<meta property="og:image" content="https://gungtasya.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tasya Indira's illustrated shelves with a polaroid, a pink camera, flowers and matcha">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://gungtasya.com/#website",
+   "url": "https://gungtasya.com/",
+   "name": "Tasya Indira",
+   "alternateName": [
+    "gungtasya",
+    "gungtasya.com"
+   ],
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://gungtasya.com/#tasya"
+   }
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://gungtasya.com/#page",
+   "url": "https://gungtasya.com/",
+   "name": "Tasya Indira (gungtasya)",
+   "isPartOf": {
+    "@id": "https://gungtasya.com/#website"
+   },
+   "dateCreated": "2026-12-25T09:00:00+08:00",
+   "dateModified": "2026-12-28T12:00:00+08:00",
+   "mainEntity": {
+    "@type": "Person",
+    "@id": "https://gungtasya.com/#tasya",
+    "name": "Tasya Indira",
+    "givenName": "Tasya",
+    "familyName": "Indira",
+    "alternateName": [
+     "tasya",
+     "gungtasya",
+     "gung tasya"
+    ],
+    "url": "https://gungtasya.com/",
+    "image": [
+     "https://gungtasya.com/tasya-indira.jpg",
+     "https://gungtasya.com/share.jpg"
+    ],
+    "description": "Tasya Indira (gungtasya) lives in Bali, Indonesia and shares photos, videos, art, playlists and moodboards.",
+    "jobTitle": "Digital Marketing Specialist",
+    "worksFor": {
+     "@type": "Organization",
+     "name": "BaliSuperHost",
+     "url": "https://bestay.co/"
+    },
+    "alumniOf": {
+     "@type": "CollegeOrUniversity",
+     "name": "President University"
+    },
+    "homeLocation": {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Denpasar",
+      "addressRegion": "Bali",
+      "addressCountry": "ID"
+     }
+    },
+    "knowsAbout": [
+     "Digital marketing",
+     "Performance marketing",
+     "Content creation",
+     "Visual communication design",
+     "Graphic design",
+     "Photography"
+    ],
+    "sameAs": [
+     "https://www.instagram.com/gungtasya",
+     "https://www.tiktok.com/@gung_tasya",
+     "https://www.linkedin.com/in/gungtasya",
+     "https://www.behance.net/gungtasya",
+     "https://www.pinterest.com/gung_tasya/",
+      "https://github.com/gungtasya",
+     "https://open.spotify.com/user/gungtasya"
+    ]
+   }
+  }
+ ]
+}
+</script>
 <meta name="theme-color" content="#F9F1E6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23EDB7BF'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23FFFDF9' font-family='Georgia' font-style='italic'%3Et%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,6 +144,9 @@
 html{background:var(--wall);-webkit-text-size-adjust:100%}
 html,body,svg text{font-variant-emoji:text}
 body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* the name as real text, for screen readers and search (the big "tasya" is a drawing) */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* the room: fills the whole screen at every size */
 .room{position:relative;width:100%;min-height:100vh;min-height:100svh;overflow:hidden;background-color:var(--wall)}
@@ -99,9 +204,9 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 .evening .night{opacity:1}
 .changing :where(.scene *){transition:fill .9s,stroke .9s,stop-color .9s}
 .evening .lbl{fill:#F4EDE1}
-.evening [data-name="spotify"] .lbl{fill:#1E1814}
+.evening :is([data-name="spotify"],[data-name="pinterest"]) .lbl{fill:#1E1814}
 .evening .uline{stroke:#F4EDE1!important}
-.evening [data-name="spotify"] .uline{stroke:#1E1814!important}
+.evening :is([data-name="spotify"],[data-name="pinterest"]) .uline{stroke:#1E1814!important}
 .evening .ring{stroke:#6E1F2B!important}
 .room.evening .foot{color:#2A1F1A}
 /* photos from the string, up close: a row you can swipe. Photo and words are one card, so they always arrive together */
@@ -128,8 +233,9 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 /* the phone and the earphones are connected, so they must not jump away from each other:
    the phone only grows a little, the earphones swing from the point where the wire leaves the shelf */
 [data-name="tiktok"]:is(:hover,:focus-visible,:active) .lift{transform:scale(1.025)!important}
-[data-name="spotify"] :is(.lift,.wig),.idle [data-name="spotify"] .wig{transform-box:view-box!important;transform-origin:0 0!important}
+:is([data-name="spotify"],[data-name="pinterest"]) :is(.lift,.wig),.idle :is([data-name="spotify"],[data-name="pinterest"]) .wig{transform-box:view-box!important;transform-origin:0 0!important}
 [data-name="spotify"]:is(:hover,:focus-visible,:active) .lift{transform:rotate(5deg)!important}
+[data-name="pinterest"]:is(:hover,:focus-visible,:active) .lift{transform:rotate(-5deg) scale(1.04)!important}
 
 /* always moving */
 .lamp{transform-origin:0 0;animation:lamp 6s ease-in-out infinite alternate}
@@ -154,6 +260,19 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 @keyframes flash{0%,88%,100%{opacity:0;transform:scale(.4)}90%{opacity:1;transform:scale(1.5)}92%{opacity:.2}94%{opacity:1;transform:scale(1.8)}}
 .prog{stroke-dasharray:80;stroke-dashoffset:80;animation:prog 7s linear infinite}
 @keyframes prog{to{stroke-dashoffset:0}}
+/* the poodle: breathing, dreaming (z z z), and happy for a moment when you pat it */
+.breathe,.nod{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3.600s ease-in-out infinite alternate}
+.nod{animation-name:nod}
+@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.015,1.055)}}
+@keyframes nod{from{transform:translateY(0)}to{transform:translateY(-.7px)}}
+.z{opacity:0;animation:zzz 4.500s ease-in-out var(--z,0s) infinite}
+@keyframes zzz{0%{opacity:0;transform:translate(-1px,3px)}25%,55%{opacity:.85}80%,100%{opacity:0;transform:translate(1.500px,-3px)}}
+.awake{opacity:0}
+.asleep,.awake,.zzz{transition:opacity .25s}
+.happy .awake{opacity:1}.happy :is(.asleep,.zzz){opacity:0}
+.happy .tail{animation:wag .16s ease-in-out infinite alternate}
+@media (hover:hover){[data-at="gh"]:not(.happy):hover .tail{animation:wag .6s ease-in-out infinite alternate}}
+@keyframes wag{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
 .caret{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{fill-opacity:0}}
 .mote{opacity:0;animation:mote var(--d,9s) ease-in-out infinite;animation-delay:var(--dl,0s)}
@@ -162,13 +281,13 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 /* nobody touched anything for a bit: show what's clickable */
 .idle .obj .wig{transform-box:fill-box;transform-origin:50% 100%;animation:nudge 4s ease-in-out infinite;animation-delay:calc(var(--i,0) * .5s)}
 @keyframes nudge{0%,72%,100%{transform:rotate(0)}78%{transform:rotate(-2.5deg)}84%{transform:rotate(2deg)}90%{transform:rotate(-.8deg)}}
-.idle .ring{animation:ring 10s ease-in-out infinite;animation-delay:calc(var(--i,0) * 2s)}
+.idle .ring{animation:ring 14s ease-in-out infinite;animation-delay:calc(var(--i,0) * 2s)}
 @keyframes ring{0%,26%,100%{opacity:0}13%{opacity:.85}}
 .hint{position:fixed;left:50%;bottom:calc(8px + env(safe-area-inset-bottom));z-index:5;transform:translate(-50%,220%);transition:transform .6s cubic-bezier(.2,.9,.2,1.1);pointer-events:none;
   background:var(--milk);color:var(--ink);padding:9px 16px;border-radius:999px;font:500 11.5px/1 var(--sans);white-space:nowrap;box-shadow:0 8px 20px -8px rgba(120,74,68,.45)}
 /* on desktop tiktok sits on the cream wall and linkedin on the matcha one */
 .room[data-layout="wide"] [data-name="tiktok"] .ring{stroke:var(--rose)!important}
-.room[data-layout="wide"] :is([data-name="linkedin"],[data-name="spotify"]) .ring{stroke:var(--milk)}
+.room[data-layout="wide"] :is([data-name="linkedin"],[data-name="spotify"],[data-name="github"]) .ring{stroke:var(--milk)}
 :is(.idle,.hello) .hint{transform:translate(-50%,0)}
 
 /* fairy light that follows the mouse (desktop only). It fades in on things you can tap,
@@ -190,6 +309,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 </head>
 <body>
 <main class="room">
+<h1 class="sr">Tasya Indira</h1>
 <!-- The transforms below are the phone layout. The script at the bottom moves things around for tablet and desktop. -->
 <svg class="scene" viewBox="0 0 400 850" role="group" aria-label="tasya's shelves. Tap an object to open it.">
   <defs>
@@ -258,7 +378,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <g id="motes" pointer-events="none" transform="translate(300 104)"></g>
 
   <!-- name -->
-  <g data-at="name" transform="translate(25 110) scale(0.98)"><g role="img" aria-label="tasya" transform="skewX(-8)"><!-- skewX is the tilt: 0 is straight up, -12 is more italic -->
+  <g data-at="name" transform="translate(25 110) scale(0.98)"><g aria-hidden="true" transform="skewX(-8)"><!-- skewX is the tilt: 0 is straight up, -12 is more italic -->
       <path fill="#4C3732" fill-rule="evenodd" d="M15.39 -61.69C14.84 -60.66 14.49 -59.48 14.01 -58.39C12.50 -55.03 10.46 -51.58 7.49 -49.32C6.17 -48.31 4.71 -47.48 3.21 -46.75C2.47 -46.38 1.67 -46.10 0.97 -45.65C0.69 -45.47 0.41 -45.24 0.22 -44.96C-0.07 -44.55 0.02 -44.19 0.10 -43.75C0.30 -43.56 0.43 -43.40 0.71 -43.31C2.39 -42.74 6.34 -43.52 8.37 -43.24C8.69 -41.25 8.45 -39.01 8.45 -36.97C8.45 -31.44 8.45 -25.90 8.45 -20.37C8.45 -15.82 8.18 -11.11 9.05 -6.62C9.35 -5.09 9.89 -3.59 10.87 -2.36C12.78 0.04 15.96 0.50 18.84 0.53C22.45 0.57 26.26 0.25 29.53 -1.39C30.53 -1.89 31.43 -2.54 32.37 -3.12C34.12 -2.35 35.55 -1.33 37.46 -0.74C45.00 1.60 53.31 -0.12 58.21 -6.58C59.19 -7.88 59.99 -9.31 60.65 -10.79C60.95 -11.47 61.19 -12.27 61.57 -12.85C61.88 -10.60 61.53 -8.30 62.01 -6.03C62.79 -2.29 64.87 0.03 68.83 0.19C70.09 0.25 71.36 0.12 72.54 -0.35C73.63 -0.78 74.52 -1.53 75.48 -2.15C81.13 0.48 88.24 1.70 94.32 -0.21C98.53 -1.54 102.26 -4.55 103.63 -8.85C104.41 -11.27 104.48 -14.06 103.65 -16.48C99.58 -28.34 79.40 -25.22 81.34 -36.65C81.71 -38.78 83.01 -40.48 85.05 -41.25C86.66 -41.86 88.73 -42.12 90.42 -41.70C93.81 -40.87 96.75 -37.79 98.35 -34.81C98.79 -33.98 99.05 -33.05 99.45 -32.23L101.53 -32.26L101.13 -40.42C104.79 -40.06 105.33 -36.67 106.46 -33.79C109.33 -26.47 112.10 -19.11 114.94 -11.78C115.88 -9.35 116.81 -6.92 117.75 -4.49C118.57 -2.37 119.54 -0.25 119.87 2.02C120.11 3.75 119.11 6.22 118.54 7.86C118.06 9.22 117.39 11.53 116.31 12.51C115.85 12.92 115.09 13.42 114.47 13.50C113.22 13.68 111.01 12.93 109.51 13.01C108.93 13.04 108.44 13.26 107.89 13.37C106.57 13.63 105.53 13.99 105.10 15.41C104.81 16.36 105.04 17.34 105.54 18.17C107.50 21.50 111.52 20.59 114.20 18.73C116.09 17.42 117.51 15.54 118.59 13.53C120.48 10.02 122.10 4.99 123.55 1.17C126.36 -6.29 129.22 -13.73 132.09 -21.16C132.79 -22.98 133.97 -26.76 134.88 -28.23C134.95 -26.96 134.71 -25.63 134.68 -24.34C134.61 -20.11 135.21 -15.78 136.87 -11.87C138.08 -9.00 139.93 -6.36 142.38 -4.43C149.12 0.90 159.98 1.25 166.59 -4.46C168.69 -6.27 170.26 -8.59 171.41 -11.10C171.77 -11.87 172.03 -12.70 172.42 -13.44C172.60 -12.57 172.52 -11.57 172.52 -10.65C172.52 -8.16 172.81 -5.53 174.10 -3.35C175.01 -1.80 176.52 -0.89 178.27 -0.55C179.90 -0.23 181.69 -0.29 183.27 -0.86C186.36 -1.99 189.12 -5.11 189.99 -8.25L188.81 -8.99C187.93 -8.55 187.21 -7.83 186.26 -7.43C184.92 -6.86 182.85 -7.04 181.78 -8.07C181.15 -8.69 180.83 -9.56 180.69 -10.42C180.33 -12.60 180.56 -16.98 180.56 -19.38C180.56 -26.54 180.51 -33.70 180.48 -40.86C180.47 -43.04 180.46 -45.22 180.45 -47.40C180.44 -48.50 180.52 -49.64 180.38 -50.72C180.08 -50.86 179.67 -51.12 179.31 -51.10C178.66 -51.05 173.54 -48.04 172.27 -47.57C169.61 -48.65 166.99 -49.73 164.15 -50.29C158.33 -51.44 151.86 -49.94 146.86 -46.85C145.68 -46.12 144.56 -45.29 143.50 -44.39C143.03 -43.98 142.51 -43.21 141.93 -42.99C141.42 -42.79 140.68 -42.88 140.14 -42.84C137.41 -42.68 134.67 -42.65 131.94 -42.81C130.18 -42.91 128.39 -43.16 126.65 -43.21L126.61 -41.52C128.37 -40.77 133.27 -40.38 134.22 -38.87C134.86 -37.87 134.62 -36.33 134.37 -35.24C133.93 -33.33 133.05 -31.45 132.37 -29.62C131.33 -26.82 130.34 -24.00 129.31 -21.19C128.09 -17.91 126.93 -14.60 125.71 -11.32C125.23 -10.01 124.85 -8.60 124.22 -7.37C123.38 -8.63 123.00 -10.48 122.46 -11.94C121.24 -15.26 120.10 -18.62 118.87 -21.95C117.69 -25.14 116.59 -28.35 115.42 -31.54C114.69 -33.51 113.87 -35.49 113.27 -37.51C113.12 -38.02 113.06 -38.57 113.29 -39.07C114.30 -41.20 118.64 -40.77 120.56 -41.41L120.56 -43.18C118.65 -43.26 116.58 -42.87 114.63 -42.79C111.01 -42.63 107.37 -42.72 103.74 -42.91C101.98 -43.00 100.10 -42.97 98.37 -43.27C97.55 -43.42 96.73 -43.81 95.91 -44.00C93.57 -44.55 91.12 -44.75 88.72 -44.65C85.93 -44.53 83.12 -43.91 80.64 -42.61C77.56 -40.99 75.06 -38.13 74.51 -34.62C74.26 -33.01 74.36 -31.30 74.76 -29.72C77.61 -18.36 97.71 -20.54 98.15 -9.93C98.40 -3.65 91.88 -0.65 86.46 -2.39C84.01 -3.18 81.86 -4.87 80.22 -6.83C78.87 -8.45 77.86 -10.35 77.13 -12.33C76.85 -13.09 76.65 -13.90 76.35 -14.63L74.45 -14.60C74.27 -12.11 75.25 -9.23 74.97 -6.77C73.22 -6.29 71.07 -6.69 70.22 -8.48C69.90 -9.15 69.78 -9.91 69.72 -10.65C69.49 -13.92 69.68 -18.05 69.67 -21.42C69.65 -28.81 69.62 -36.20 69.59 -43.60C69.58 -45.75 69.75 -48.00 69.53 -50.13L68.40 -50.54L61.43 -47.01C59.79 -47.58 58.20 -48.35 56.53 -48.87C50.53 -50.75 44.39 -50.35 38.67 -47.71C37.70 -47.26 36.75 -46.76 35.84 -46.20C35.22 -45.81 34.60 -45.32 33.96 -45.03L33.83 -48.65L17.21 -48.46L16.92 -61.68L15.39 -61.69ZM158.46 -46.69C136.17 -45.82 138.80 -5.99 157.57 -5.96C158.86 -5.96 160.08 -6.00 161.32 -6.37C167.88 -8.31 171.24 -15.82 172.19 -22.05C172.55 -24.38 172.56 -26.73 172.51 -29.08C172.41 -33.83 171.83 -39.28 168.52 -42.97C165.97 -45.82 162.18 -46.84 158.46 -46.69ZM47.26 -46.11C25.63 -44.77 27.47 -5.75 47.01 -5.37C55.25 -5.21 59.83 -13.48 61.16 -20.60C61.59 -22.87 61.63 -25.13 61.63 -27.43C61.61 -32.30 61.24 -37.88 58.09 -41.86C55.49 -45.16 51.33 -46.37 47.26 -46.11ZM17.18 -43.47C17.04 -42.13 17.13 -40.73 17.13 -39.37C17.13 -36.85 17.13 -34.33 17.13 -31.81C17.13 -25.49 16.81 -18.50 17.38 -12.26C17.55 -10.36 17.70 -8.02 18.69 -6.35C20.53 -3.24 27.04 -3.78 29.61 -5.53C28.40 -7.22 27.14 -8.79 26.24 -10.72C22.34 -19.13 23.03 -30.42 27.90 -38.28C28.74 -39.63 29.71 -40.93 30.81 -42.09C31.40 -42.71 32.07 -43.28 32.61 -43.90C31.72 -44.09 18.19 -43.71 17.18 -43.47Z"/>
       <g transform="translate(47 -27.2)"><g class="name-flower" style="--dl:0s"><path fill="#E7B6BA" stroke="#E7B6BA" stroke-width=".7" stroke-linejoin="round" d="M-3.34 -3.98C-9.56 -12.38 8.21 -13.31 2.91 -4.31C8.95 -12.21 14.57 4.11 5.02 1.35C14.84 3.77 1.67 15.22 0.27 5.19C-0.11 15.98 -14.98 5.57 -4.85 1.86C-14.22 5.67 -10.30 -11.33 -3.34 -3.98Z"/><path fill="#8EA160" d="M3.6 9.4C3.6 5.8 8.2 .9 11.2 .8C13.2 2.400 8.400 9.200 3.600 9.400Z"/><ellipse cx=".1" cy="-.1" rx="2.45" ry="2.35" fill="#F2DDA8"/></g></g>
       <g transform="translate(157.7 -27.2)"><g class="name-flower" style="--dl:-2.4s"><path fill="#D88F9C" stroke="#D88F9C" stroke-width=".7" stroke-linejoin="round" d="M-2.83 -4.36C-8.30 -13.46 9.66 -12.52 3.17 -4.13C9.49 -12.44 14.99 4.49 4.89 1.78C13.76 5.90 -0.73 14.96 -0.23 5.20C-0.61 15.30 -14.54 4.80 -5.00 1.43C-15.53 3.76 -9.03 -13.19 -2.83 -4.36Z"/><path fill="#8EA160" d="M3.6 9.4C3.6 5.8 8.2 .9 11.2 .8C13.2 2.400 8.400 9.200 3.600 9.400Z"/><ellipse cx=".1" cy="-.1" rx="2.45" ry="2.35" fill="#F2DDA8"/></g></g>
@@ -377,7 +497,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <!-- ============ the four links ============ -->
 
   <!-- instagram: a print and the pink digicam -->
-  <a class="obj" href="https://www.instagram.com/gungtasya" target="_blank" rel="noopener" aria-label="Instagram, @gungtasya" style="--i:0" data-name="instagram">
+  <a class="obj" href="https://www.instagram.com/gungtasya" target="_blank" rel="noopener me" aria-label="Instagram, @gungtasya" style="--i:0" data-name="instagram">
     <g data-at="ig" transform="translate(100 340)"><g transform="translate(-100 -339)">
       <ellipse cx="100" cy="339" rx="84" ry="6" fill="url(#contact)"/>
       <rect x="22" y="164" width="162" height="176" fill="transparent"/>
@@ -413,7 +533,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   </g>
 
   <!-- tiktok: phone playing a video, daisies -->
-  <a class="obj" href="https://www.tiktok.com/@gung_tasya" target="_blank" rel="noopener" aria-label="TikTok, @gung_tasya" style="--i:1" data-name="tiktok">
+  <a class="obj" href="https://www.tiktok.com/@gung_tasya" target="_blank" rel="noopener me" aria-label="TikTok, @gung_tasya" style="--i:1" data-name="tiktok">
     <g data-at="tt" transform="translate(104 560)"><g transform="translate(-112 -560)">
       <ellipse cx="112" cy="560" rx="74" ry="6" fill="url(#contact)"/>
       <rect x="46" y="425" width="136" height="136" fill="transparent"/>
@@ -442,11 +562,11 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         <path d="M144 533H172L168.5 559C168.3 560 167.5 560.5 166.5 560.5H149.5C148.5 560.5 147.7 560 147.5 559Z" fill="#F3D98F"/><rect x="142" y="530" width="32" height="6" rx="2.5" fill="#F9E8B8"/>
       </g></g>
     </g></g>
-    <g data-lbl="tt" transform="translate(104 560)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">watch my videos ↗︎</text><path class="uline" d="M-48.7 18.5H48.7"/></g></g>
+    <g data-lbl="tt" transform="translate(104 560)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(-10.3 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">watch my videos ↗︎</text><path class="uline" d="M-48.7 18.5H48.7"/></g></g>
   </a>
 
   <!-- spotify: wired earphones, plugged into the phone and hanging off the shelf -->
-  <a class="obj" href="https://open.spotify.com/user/gungtasya" target="_blank" rel="noopener" aria-label="Spotify, gungtasya" style="--i:4" data-name="spotify">
+  <a class="obj" href="https://open.spotify.com/user/gungtasya" target="_blank" rel="noopener me" aria-label="Spotify, gungtasya" style="--i:4" data-name="spotify">
     <g data-at="sp" transform="translate(31 560)">
       <rect x="-26" y="2" width="56" height="106" fill="transparent"/>
       <g fill="#64803F"><g class="mote" style="--d:4.800s;--dx:-6px"><ellipse cx="-21.600" cy="58" rx="2.100" ry="1.600"/><ellipse cx="-15.600" cy="56.500" rx="2.100" ry="1.600"/><path d="M-19.800 58V49.500L-13.800 48V56.500" fill="none" stroke="#64803F" stroke-width="1.200" stroke-linejoin="round"/></g><g class="mote" style="--d:5.600s;--dl:-2.500s;--dx:8px"><ellipse cx="19.500" cy="66" rx="2.300" ry="1.700" transform="rotate(-18 19.500 66)"/><path d="M21.600 65.500V56.500C22 58.500 24.600 58.800 24.600 61.500" fill="none" stroke="#64803F" stroke-width="1.100" stroke-linecap="round"/></g></g>
@@ -466,7 +586,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   </a>
 
   <!-- behance: flower painting + brushes -->
-  <a class="obj" href="https://www.behance.net/gungtasya" target="_blank" rel="noopener" aria-label="Behance, my art and design" style="--i:2" data-name="behance">
+  <a class="obj" href="https://www.behance.net/gungtasya" target="_blank" rel="noopener me" aria-label="Behance, my art and design" style="--i:2" data-name="behance">
     <g data-at="be" transform="translate(302 560)"><g transform="translate(-298 -559)">
       <ellipse cx="298" cy="559" rx="76" ry="6" fill="url(#contact)"/>
       <rect x="222" y="440" width="152" height="120" fill="transparent"/>
@@ -488,11 +608,11 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         <use href="#bloom" transform="translate(332 526) scale(1.250)" fill="#EFC765"/>
       </g></g>
     </g></g>
-    <g data-lbl="be" transform="translate(302 560)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">things i made ↗︎</text><path class="uline" d="M-39.9 18.5H39.9"/></g></g>
+    <g data-lbl="be" transform="translate(302 560)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(7.6 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">things i made ↗︎</text><path class="uline" d="M-39.9 18.5H39.9"/></g></g>
   </a>
 
   <!-- linkedin: laptop -->
-  <a class="obj" href="https://www.linkedin.com/in/gungtasya" target="_blank" rel="noopener" aria-label="LinkedIn" style="--i:3" data-name="linkedin">
+  <a class="obj" href="https://www.linkedin.com/in/gungtasya" target="_blank" rel="noopener me" aria-label="LinkedIn" style="--i:3" data-name="linkedin">
     <g data-at="li" transform="translate(106 780)"><g transform="translate(-102 -777)">
       <ellipse cx="102" cy="777" rx="84" ry="6" fill="url(#contact)"/>
       <rect x="26" y="680" width="152" height="97" fill="transparent"/>
@@ -509,6 +629,58 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     <g data-lbl="li" transform="translate(106 780)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">the work me ↗︎</text><path class="uline" d="M-37 18.5H37"/></g></g>
   </a>
 
+  <!-- pinterest: a little moodboard, pinned to the wall. 0,0 is the pin, it hangs from there -->
+  <a class="obj" href="https://www.pinterest.com/gung_tasya/" target="_blank" rel="noopener me" aria-label="Pinterest, my pins" style="--i:5" data-name="pinterest">
+    <g data-at="pi" transform="translate(288 373)">
+      <rect x="-34" y="-7" width="68" height="78" fill="transparent"/>
+      <g class="lift"><g class="wig">
+        <ellipse class="ring" style="stroke:#FFFDF9" cx="0" cy="29" rx="40" ry="40"/>
+        <g class="swing" style="--d:6.6s"><g transform="rotate(3)">
+          <rect x="-26" y="-1" width="54" height="55" rx="3" fill="#64803F" opacity=".22"/>
+          <rect x="-27" y="-3" width="54" height="55" rx="3" fill="#FFFDF9"/>
+          <rect x="-24" y="0" width="22.500" height="28" rx="3" fill="#F9DDE2"/><path d="M-12.500 28C-12.500 23-13 19-12.500 14" fill="none" stroke="#738F48" stroke-width="1.300"/><use href="#oleaf" transform="translate(-12 22) rotate(-35) scale(.6)" fill="#86A154"/><use href="#bloom" transform="translate(-12.700 11.500) scale(.95)" fill="#E68A9B"/>
+          <rect x="-24" y="31" width="22.500" height="18" rx="3" fill="#F4DE9F"/><use href="#bloom" transform="translate(-12.700 40) scale(.7)" fill="#FFFDF9"/>
+          <rect x="1.500" y="0" width="22.500" height="17" rx="3" fill="#CFE0E6"/><path d="M6.500 12.500A3 3 0 0 1 7.500 6.700A4.300 4.300 0 0 1 15.700 6A3.400 3.400 0 0 1 18.500 12.500Z" fill="#FFFDF9"/>
+          <rect x="1.500" y="20" width="22.500" height="29" rx="3" fill="#A3B672"/><path d="M12.700 47V28" stroke="#FFFDF9" stroke-width="1" stroke-linecap="round"/><g fill="#FFFDF9"><ellipse rx="4.300" ry="1.900" transform="translate(16.9 42) rotate(-32)"/><ellipse rx="4.300" ry="1.900" transform="translate(8.5 42) rotate(32)"/><ellipse rx="4.300" ry="1.900" transform="translate(16.9 36) rotate(-32)"/><ellipse rx="4.300" ry="1.900" transform="translate(8.5 36) rotate(32)"/><ellipse rx="4.300" ry="1.900" transform="translate(16.9 30.5) rotate(-32)"/><ellipse rx="4.300" ry="1.900" transform="translate(8.5 30.5) rotate(32)"/><ellipse rx="1.900" ry="3.400" transform="translate(12.700 26)"/></g>
+        </g></g>
+        <ellipse cx="1.500" cy="3" rx="4" ry="2.200" fill="#4C3732" opacity=".22"/><circle r="4.600" fill="#D4606E"/><circle cx="-1.400" cy="-1.500" r="1.300" fill="#FFFDF9" opacity=".75"/>
+      </g></g>
+      <g data-lbl="pin" transform="translate(0 53)"><g class="tag" transform="translate(0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">my pins ↗︎</text><path class="uline" d="M-25 18.5H25"/></g></g>
+    </g>
+  </a>
+
+  <!-- a poodle puppy, asleep on a cushion: tap it to pat it (see the script). 0,0 is the shelf -->
+    <g data-at="gh" transform="translate(200 560)">
+      <ellipse rx="27" ry="4" fill="url(#contact)"/>
+      <rect x="-26" y="-45" width="53" height="45" fill="transparent"/>
+      <g class="pup"><g>
+        <rect x="-24" y="-7.500" width="49" height="7.500" rx="3.700" fill="#F2B6C3"/><path d="M-20-2.600H21" stroke="#FFFDF9" stroke-width="1" stroke-dasharray="2 2.400" stroke-linecap="round" opacity=".8"/>
+        <g class="breathe">
+          <g transform="translate(20 -15)"><g class="tail"><g fill="#DDBB92"><circle cx="1.2" cy="-3.6" r="3.9"/><circle cx="3.6" cy="-1.4" r="3"/><circle cx="-0.8" cy="-1.4" r="3"/></g></g></g>
+          <g fill="#DDBB92"><circle cx="4" cy="-14" r="8"/><circle cx="10" cy="-19.5" r="7.5"/><circle cx="17" cy="-16" r="7"/><circle cx="20" cy="-11" r="5"/><circle cx="12" cy="-12" r="8"/></g><path d="M-6-6.500V-14H22C25-11 25-8 22.500-6.500Z" fill="#DDBB92"/>
+          <path d="M7 -21c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3M13 -18c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3M8.5 -14c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3M15.5 -11.5c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3" fill="none" stroke="#C99F74" stroke-width=".9" stroke-linecap="round"/>
+        </g>
+        <g fill="#FFF8F0"><circle cx="-16.5" cy="-7.5" r="3.6"/><circle cx="-4" cy="-7.5" r="3.6"/><circle cx="-13.2" cy="-7" r="3"/><circle cx="-7" cy="-7" r="3"/></g>
+        <g class="nod">
+          <g fill="#C99F74"><circle cx="-19.5" cy="-17.5" r="4.2"/><circle cx="-20.8" cy="-13" r="4.2"/><circle cx="-19" cy="-9.5" r="3.6"/></g>
+          <circle cx="-10.500" cy="-16" r="8.800" fill="#DDBB92"/>
+          <g fill="#C99F74"><circle cx="1" cy="-17.5" r="4.2"/><circle cx="2" cy="-13" r="4.2"/><circle cx="0.4" cy="-9.5" r="3.6"/></g>
+          <g fill="#DDBB92"><circle cx="-15.5" cy="-24" r="4.3"/><circle cx="-10.5" cy="-26.8" r="5.2"/><circle cx="-5.2" cy="-24" r="4.3"/><circle cx="-10.5" cy="-22.5" r="4.5"/></g><path d="M-16.5 -24c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3M-12 -28c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3M-7.5 -24.5c.4-2.200 3.800-2.200 3.800.2c0 1.700-2.400 1.800-2.500.3" fill="none" stroke="#C99F74" stroke-width=".9" stroke-linecap="round"/>
+          <g fill="#FFF8F0"><circle cx="-13" cy="-11.8" r="3.7"/><circle cx="-8" cy="-11.8" r="3.7"/><circle cx="-10.5" cy="-13.3" r="3.5"/></g>
+          <g class="asleep"><path d="M-16.700-17.200C-16-15.600-13.900-15.600-13.200-17.200M-7.800-17.200C-7.100-15.600-5-15.600-4.300-17.200" fill="none" stroke="#4C3732" stroke-width="1.100" stroke-linecap="round"/></g>
+          <g class="awake"><path d="M-16.700-16C-16-18.300-13.900-18.300-13.200-16M-7.800-16C-7.100-18.300-5-18.300-4.300-16" fill="none" stroke="#4C3732" stroke-width="1.200" stroke-linecap="round"/></g>
+          <ellipse cx="-16.800" cy="-13.600" rx="1.600" ry="1" fill="#E99AA8" opacity=".6"/><ellipse cx="-4.200" cy="-13.600" rx="1.600" ry="1" fill="#E99AA8" opacity=".6"/>
+          <path d="M-12.400-15.200C-12.400-16-8.600-16-8.600-15.200C-8.600-14-9.700-13-10.500-13C-11.300-13-12.400-14-12.400-15.200Z" fill="#4C3732"/>
+          <path d="M-10.500-13V-11.800M-10.500-11.800C-11-10.600-12.300-10.500-13-11.100M-10.500-11.800C-10-10.600-8.700-10.500-8-11.100" fill="none" stroke="#4C3732" stroke-width=".8" stroke-linecap="round"/>
+        </g>
+        <g class="zzz" fill="none" stroke="#4C3732" stroke-width="1.100" stroke-linecap="round" stroke-linejoin="round"><path class="z" d="M2-28H5L2-24.500H5"/><path class="z" style="--z:.9s" d="M7-34.500H11L7-30H11"/><path class="z" style="--z:1.8s" d="M13-42.500H18L13-37H18"/></g>
+      </g></g>
+    </g>
+  <!-- github: the words under the puppy -->
+  <a class="obj" href="https://github.com/gungtasya" target="_blank" rel="noopener me" aria-label="GitHub, bits and pieces" style="--i:6" data-name="github">
+    <g data-lbl="gh" transform="translate(200 560)"><ellipse class="ring" pointer-events="none" style="stroke:#FFFDF9" cy="-18" rx="31" ry="25"/><rect x="-46" width="94" height="26" fill="transparent"/><g class="tag" transform="translate(4.9 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">bits &amp; pieces ↗︎</text><path class="uline" d="M-39 18.5H39"/></g></g>
+  </a>
+
   <!-- trailing plant -->
   <g data-at="pothos" transform="translate(367 340)">
     <ellipse rx="24" ry="4" fill="url(#contact)"/>
@@ -523,7 +695,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <g id="fx" pointer-events="none"></g>
 </svg>
 <div class="night"></div>
-<p class="foot">© 2027 tasya</p>
+<p class="foot">© 2027 tasya indira</p>
 </main>
 
 <div class="hint" aria-hidden="true">psst, tap anything on the shelves</div>
@@ -546,15 +718,15 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
      at       thing: [x, y, scale]   */
   const CREAM='#F9F1E6', MATCHA='#A9B97A', BUTTER='#FAF0D0';
   const LAYOUTS={
-    phone:{walls:[CREAM,MATCHA,BUTTER],w:400,h:850,lamp:[292,104],shelves:[[340],[560],[780]],label:1.1,labelAt:{sp:['left',14]},
-      at:{name:[25,110,.98],tag:[30,146,1],ig:[100,340,1],candle:[205,340,1],can:[240,340,.88],vase:[293,340,1],pothos:[367,340,1],hanging:[199,362,1],
+    phone:{walls:[CREAM,MATCHA,BUTTER],w:400,h:850,lamp:[292,104],shelves:[[340],[560],[780]],label:1.1,labelAt:{sp:['left',14],tt:['left',38],gh:['left',162],be:['left',264]},
+      at:{name:[25,110,.98],tag:[30,146,1],ig:[100,340,1],candle:[205,340,1],can:[240,340,.88],vase:[293,340,1],pothos:[367,340,1],hanging:[199,362,1],pi:[288,373,1],gh:[200,560,1],
           tt:[104,560,1],sp:[31,560,1],be:[302,560,1],garland:[232,597,.96],li:[106,780,1],books:[302,780,1]}},
     tablet:{walls:[CREAM,MATCHA,BUTTER],w:600,h:850,lamp:[430,110],shelves:[[362],[574],[786]],label:1.15,
-      at:{name:[42,122,1.18],tag:[48,166,1.15],ig:[132,362,1.05],candle:[292,362,1.05],can:[366,362,1.05],vase:[428,362,1.15],pothos:[546,362,1.15],hanging:[300,384,1.2],
+      at:{name:[42,122,1.18],tag:[48,166,1.15],ig:[132,362,1.05],candle:[292,362,1.05],can:[366,362,1.05],vase:[428,362,1.15],pothos:[546,362,1.15],hanging:[300,384,1.2],pi:[398,389,1],gh:[293,574,1.12],
           tt:[142,574,1.12],sp:[48,574,.95],be:[456,574,1.12],garland:[280,608,1],li:[176,786,1.12],books:[450,786,1.12]}},
-    wide:{walls:[CREAM,MATCHA],w:900,h:600,lamp:[662,84],shelves:[[290,362],[538]],label:1.2,
+    wide:{walls:[CREAM,MATCHA],w:900,h:600,lamp:[662,84],shelves:[[290,362],[538]],label:1.2,labelAt:{gh:['right',886]},
       at:{name:[37,180,1.5],tag:[44,234,1.4],ig:[460,290,1.08],tt:[668,290,1.06],sp:[582,290,.86],can:[756,290,.84],vase:[805,290,1.04],pothos:[867,290,1],
-          li:[142,538,1.2],candle:[276,538,1.15],be:[408,538,1.18],potted:[553,538,1.08],garland:[730,333,.79],books:[738,538,1.2]}}
+          li:[142,538,1.2],candle:[276,538,1.15],pi:[212,312,1.2],gh:[848,538,1.12],be:[408,538,1.18],potted:[553,538,1.08],garland:[730,333,.79],books:[726,538,1.2]}}
   };
 
   function screenHeight(){            /* the height you can really see, without the phone's address bar */
@@ -571,7 +743,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     /* whites */ 'FFFDF9 F4EDE1 FFFDF6 F4EDE1 FFFDF8 F4EDE1 FFF8F0 EDE4D3 FFF6F0 F4EDE1 F7EEE2 E9DFCE E9D3C4 DCCDB6 E9DCC6 B8A78C E5D6C6 CDBFA8 E3D2C6 CDBFA8 D9C8BE B9AA95',
     /* greens */ '64803F 565E3B 738F48 6C7249 86A154 8A9068 667A42 565E3B 6F8848 5E5A3C A3B672 7C8055 93AA5F 7C8055 86A544 8B9A50 CFDBA8 C6C99C B9C98C B3A87E EEF1DC F4EDE1',
     /* little photos */ 'F8D2B8 E8B370 B7CDD3 8E9670 EAD5B8 CDBFA8 CFE0E6 E7D3B0 D6E3E8 E7D3B0 F4C9CB 8C3B40 F5DDA6 C9A256 F6D3C6 E8B370 A8685C 6E1F2B EBDCC8 CDBFA8',
-    /* flowers, vase, pots */ 'F2B3BC 9A3A45 E892A2 6E1F2B E68A9B 8C2F3B E9A2AE 8C2F3B E99AA8 8C2F3B F5C9A8 C98A3C F0A9B5 9A3A45 F7DE97 C9A256 E58C9C 7A2430 FBEBC0 F4EDE1 F3BFA6 C98A3C F8E0A2 E0BE78 B9606F 3E0F18 EFC765 C9A256 CBDAE3 EFE6D3 B4C6D1 CDBFA8 F3D98F B8893E F9E8B8 CDA35C F1CF7E B8893E DDB557 8E6A2E',
+    /* flowers, vase, pots */ 'C99F74 8E6A2E D4606E 6E1F2B F2B3BC 9A3A45 E892A2 6E1F2B E68A9B 8C2F3B E9A2AE 8C2F3B E99AA8 8C2F3B F5C9A8 C98A3C F0A9B5 9A3A45 F7DE97 C9A256 E58C9C 7A2430 FBEBC0 F4EDE1 F3BFA6 C98A3C F8E0A2 E0BE78 B9606F 3E0F18 EFC765 C9A256 CBDAE3 EFE6D3 B4C6D1 CDBFA8 F3D98F B8893E F9E8B8 CDA35C F1CF7E B8893E DDB557 8E6A2E',
     /* camera */ 'F2B6C3 4A332A F8D0D8 D8CCBB E397A4 B8893E E3DADD B9AA95 EADFE2 D8CCBB D5C6CB A89A88 F6C6D2 F4EDE1 E0C2C9 A89A88 D3BBAA A08A72 8C7468 3E2A1F 8C7482 7A675A 4C3B47 2E2420 6D5766 5A483D',
     /* phone */ 'F6CBD2 2A1F1A E9AEB8 1E1814 F9DCC9 F6D08A F0B4BD C46B45 B9D0D6 7A3F2E F1DFC8 5E3B28 5A454C 0F0B09',
     /* sketchbook, laptop, books */ 'F4DE9F 2A1F1A DDB95C 6E1F2B DDBB92 C9A256 C5B4DA 8E5A22 E6CFC8 B9AA95 F9DDE2 D9B78A F3E3DB D8CCBB DFC7BD B9AA95 F3D08C C9A256 E9AEB6 6E1F2B EBC76C 2A1F1A'
@@ -610,7 +782,8 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
       $('.uline',g).setAttribute('d',`M${-half} 18.5H${half}`);
       let dx=0; const edge=(L.labelAt||{})[k];
       if(edge){const [x,,s]=L.at[k], own=k==='sp'?s:1, base=x+(k==='sp'?3*s:0), wide=half*L.label*own;dx=(edge[1]+(edge[0]==='left'?wide:-wide)-base)/own;}
-      g.setAttribute('transform',`translate(${dx} ${(1-L.label)*11}) scale(${L.label})`);
+      const z=L.label/(k==='pin'?L.at.pi[2]:1);   /* the pin label sits inside its drawing, keep it the size of the others */
+      g.setAttribute('transform',`translate(${dx} ${(1-z)*11}) scale(${z})`);
     });
     $$('[data-shelf]').forEach((g,i)=>{const s=L.shelves[i];
       g.style.display=s?'':'none'; if(!s) return;
@@ -673,7 +846,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   }
 
   /* idle: wiggle + rings + hint */
-  const HINTS={lamp:'psst, try the lamp',flowers:'the flowers are thirsty',photos:'tap one of the photos',matcha:'have a sip of the matcha',candle:'blow out the candle',plants:'give a plant a little shake'};
+  const HINTS={lamp:'psst, try the lamp',flowers:'the flowers are thirsty',photos:'tap one of the photos',matcha:'have a sip of the matcha',candle:'blow out the candle',plants:'give a plant a little shake',puppy:'shh, pat the puppy'};
   const tried=new Set();
   const body=document.body;
   const say=()=>{
@@ -725,7 +898,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     w.animate([[0,0],[-1,1],[.8,.8],[-.4,.4],[0,0]].map(([a,b])=>({transform:`rotate(${a*turn}deg) scale(${1+b*grow})`})),{duration:750,easing:'ease-in-out'});
   };
 
-  /* a quiet thank you: when all six have been tried, the line under the name changes. No counter, no pop-up */
+  /* a quiet thank you: when everything has been tried, the line under the name changes. No counter, no pop-up */
   const find=k=>{
     if(tried.has(k)) return; tried.add(k);
     if(tried.size<Object.keys(HINTS).length) return;
@@ -759,6 +932,22 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   play($('#matcha'),'sip','Iced matcha. Have a sip',()=>{find('matcha');
     sips=(sips+1)%LEFT.length;
     $('.liquid').style.transform=`scaleY(${LEFT[sips]})`;$('.ice').style.transform=`translateY(${(1-LEFT[sips])*30}px)`;
+  });
+
+  /* the puppy: one tap is one pat. Squish, happy eyes, waggy tail, hearts, then back to sleep */
+  const pup=$('[data-at="gh"]'); let nap;
+  play(pup,'pat','Sleeping poodle puppy. Give it a pat',()=>{find('puppy');
+    pup.classList.add('happy');clearTimeout(nap);nap=setTimeout(()=>pup.classList.remove('happy'),2600);
+    if(calm) return;
+    const box=$('.pup',pup); box.getAnimations().forEach(a=>a.cancel());
+    box.animate([['1','1'],['1.05','.86'],['.98','1.05'],['1.04','.9'],['.99','1.03'],['1','1']].map(([a,b])=>({transform:`scale(${a},${b})`})),{duration:900,easing:'ease-in-out'});
+    const [x,y,z]=spots.gh;
+    for(let i=0;i<4;i++){
+      const g=el('g',{transform:`translate(${(x+(-10+Math.random()*14)*z).toFixed(1)} ${(y-32*z).toFixed(1)})`},$('#fx'));
+      const f=el('use',{href:'#heart',fill:tint(i%2?'#E99AA8':'#D98796'),opacity:0},g);
+      const dx=(i-1.5)*9*z+Math.random()*4, big=(.9+Math.random()*.5)*z;
+      f.animate([{opacity:0,transform:`translate(0,6px) scale(${big*.4})`},{opacity:1,transform:`translate(${dx*.5}px,-8px) scale(${big})`,offset:.25},{opacity:0,transform:`translate(${dx}px,${-34*z}px) scale(${big*.85})`}],{duration:1500+Math.random()*400,delay:120+i*130,easing:'ease-out'}).onfinish=()=>g.remove();
+    }
   });
 
   /* plants: rustle, and drop a few petals or leaves */
@@ -886,7 +1075,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     const now=Date.now(); taps=taps.filter(x=>now-x<2500); taps.push(now);
     if(taps.length<5) return;
     const books=$('[data-at="books"]');
-    const a=el('a',{class:'obj',target:'_blank',rel:'noopener','aria-label':'Portfolio','data-name':'portfolio',style:'--i:4',href:atob('aHR0cHM6Ly9ndW5ndGFzeWEuZ2l0aHViLmlvL3Rhc3lhLXBvcnRmb2xpby1wYWdlLw==')},svg);
+    const a=el('a',{class:'obj',target:'_blank',rel:'noopener','aria-label':'Portfolio','data-name':'portfolio',style:'--i:4',href:atob('aHR0cHM6Ly9wb3J0Zm9saW8uZ3VuZ3Rhc3lhLmNvbS8=')},svg);
     a.append(books);
     const lb=el('g',{'data-lbl':'books',class:'pop'},a);
     el('rect',{x:-70,width:140,height:22,fill:'transparent'},lb);
