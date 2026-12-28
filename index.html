@@ -79,6 +79,7 @@
     "givenName": "Tasya",
     "familyName": "Indira",
     "alternateName": [
+     "Anak Agung Ayu Tasya Indira",
      "tasya",
      "gungtasya",
      "gung tasya"
@@ -172,6 +173,9 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 .obj:focus-visible .uline{stroke-dashoffset:0}
 .obj:focus-visible .ring{opacity:1;stroke-width:1.4}
 .obj:active .lift{transform:translateY(-3px) scale(1.01)}
+/* what you can tap: shapes that follow the drawings. Shadows, glows and floating bits never catch a tap */
+.hit{fill:transparent}
+:is(.ring,.glow,.flash,.mote,.zzz,.uline,[fill="url(#contact)"]){pointer-events:none}
 #croissant{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .pop{animation:in .6s ease both}
 @media (hover:hover){
@@ -366,7 +370,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
       <path id="cord" d="M0 0V72" stroke="#C2A184" stroke-width="1.3"/>
       <g id="lampHead"><g transform="translate(-300 0)">
         <path d="M282 100L196 340H404L318 100Z" fill="url(#cone)" pointer-events="none"/>
-        <circle cx="300" cy="102" r="30" fill="url(#warm)" class="glow" pointer-events="none"/><rect x="268" y="60" width="64" height="54" fill="transparent"/>
+        <circle cx="300" cy="102" r="30" fill="url(#warm)" class="glow" pointer-events="none"/>
         <g class="wob top"><ellipse cx="300" cy="103" rx="7" ry="5" fill="#FFF3D0"/>
         <path d="M275 101C268 84 283 73 300 73C317 73 332 84 325 101C321 106 315 106 311 101C307 107 293 107 289 101C285 106 279 106 275 101Z" fill="#F6DF9E"/>
         <path d="M289 101C287 90 291 79 300 73C309 79 313 90 311 101C307 107 293 107 289 101Z" fill="#FCEFC9"/>
@@ -394,22 +398,22 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <g data-at="garland" transform="translate(232 597) scale(0.96)">
     <path d="M-140 0Q0 28 140 0" fill="none" stroke="#B98F80" stroke-width="1"/>
     <circle cx="-140" r="2.600" fill="#D9B98F"/><circle cx="140" r="2.600" fill="#D9B98F"/>
-    <g transform="translate(-108 5.7)"><g class="swing" style="--b:0.00s"><g transform="rotate(4)"><rect x="-15" y="-5" width="30" height="40" fill="transparent"/><g class="wob top">
+    <g transform="translate(-108 5.7)"><g class="swing" style="--b:0.00s"><g transform="rotate(4)"><g class="wob top">
       <rect x="-13" y="0" width="26" height="32" fill="#FFFDF9"/><rect x="-11" y="2" width="22" height="23" fill="#F8D2B8"/><circle cx="3" cy="13" r="4" fill="#FFF3D3"/><rect x="-11" y="15" width="22" height="5" fill="#B7CDD3"/><rect x="-11" y="19" width="22" height="6" fill="#EAD5B8"/></g>
     </g></g></g>
-    <g transform="translate(-65 11)"><g class="swing" style="--b:0.13s"><g transform="rotate(-3)"><rect x="-15" y="-5" width="30" height="40" fill="transparent"/><g class="wob top">
+    <g transform="translate(-65 11)"><g class="swing" style="--b:0.13s"><g transform="rotate(-3)"><g class="wob top">
       <rect x="-13" y="0" width="26" height="32" fill="#FFFDF9"/><rect x="-11" y="2" width="22" height="23" fill="#CFE0E6"/><path d="M-11 18L-4 10L2 16L6 12L11 17V25H-11Z" fill="#86A154"/><path d="M-11 21C-4 18 4 22 11 20V25H-11Z" fill="#64803F"/></g>
     </g></g></g>
-    <g transform="translate(-22 13.7)"><g class="swing" style="--b:0.26s"><g transform="rotate(2)"><rect x="-15" y="-5" width="30" height="40" fill="transparent"/><g class="wob top">
+    <g transform="translate(-22 13.7)"><g class="swing" style="--b:0.26s"><g transform="rotate(2)"><g class="wob top">
       <rect x="-13" y="0" width="26" height="32" fill="#FFFDF9"/><rect x="-11" y="2" width="22" height="23" fill="#EBDCC8"/><circle cy="13.5" r="8" fill="#FFFDF9"/><circle cy="13.5" r="6" fill="#86A544"/><use href="#heart" transform="translate(0 14) scale(.62)" fill="#EEF1DC"/></g>
     </g></g></g>
-    <g transform="translate(22 13.7)"><g class="swing" style="--b:0.39s"><g transform="rotate(-4)"><rect x="-15" y="-5" width="30" height="40" fill="transparent"/><g class="wob top">
+    <g transform="translate(22 13.7)"><g class="swing" style="--b:0.39s"><g transform="rotate(-4)"><g class="wob top">
       <rect x="-13" y="0" width="26" height="32" fill="#FFFDF9"/><rect x="-11" y="2" width="22" height="23" fill="#93AA5F"/><use href="#bloom" transform="translate(-4 11) scale(.72)" fill="#F2B3BC"/><use href="#bloom" transform="translate(5 17) scale(.62)" fill="#FFF6F0"/><use href="#bloom" transform="translate(6 7) scale(.5)" fill="#E892A2"/></g>
     </g></g></g>
-    <g transform="translate(65 11)"><g class="swing" style="--b:0.52s"><g transform="rotate(3)"><rect x="-15" y="-5" width="30" height="40" fill="transparent"/><g class="wob top">
+    <g transform="translate(65 11)"><g class="swing" style="--b:0.52s"><g transform="rotate(3)"><g class="wob top">
       <rect x="-13" y="0" width="26" height="32" fill="#FFFDF9"/><rect x="-11" y="2" width="22" height="23" fill="#D6E3E8"/><rect x="-11" y="9" width="7" height="16" fill="#F4C9CB"/><rect x="-4" y="6" width="8" height="19" fill="#F5DDA6"/><rect x="4" y="11" width="7" height="14" fill="#A3B672"/><path d="M-9 13h3v3h-3zM-2 10h1.6v3H-2zM1 10h1.6v3H1zM6 14h3v3h-3z" fill="#FFFDF9"/></g>
     </g></g></g>
-    <g transform="translate(108 5.7)"><g class="swing" style="--b:0.65s"><g transform="rotate(-3)"><rect x="-15" y="-5" width="30" height="40" fill="transparent"/><g class="wob top">
+    <g transform="translate(108 5.7)"><g class="swing" style="--b:0.65s"><g transform="rotate(-3)"><g class="wob top">
       <rect x="-13" y="0" width="26" height="32" fill="#FFFDF9"/><rect x="-11" y="2" width="22" height="23" fill="#F6D3C6"/><circle cx="0" cy="12" r="4" fill="#FFF3D3"/><path d="M-1.500 25V9H-3V12H-4.500V15.500H-6V19H-7.500V22H-9V25ZM1.500 25V9H3V12H4.500V15.500H6V19H7.500V22H9V25Z" fill="#A8685C"/></g>
     </g></g></g>
     <g fill="#D9B98F"><rect x="-109.5" y="2.4" width="3" height="7" rx="1"/><rect x="-66.5" y="7.7" width="3" height="7" rx="1"/><rect x="-23.5" y="10.4" width="3" height="7" rx="1"/><rect x="20.5" y="10.4" width="3" height="7" rx="1"/><rect x="63.5" y="7.7" width="3" height="7" rx="1"/><rect x="106.5" y="2.4" width="3" height="7" rx="1"/></g>
@@ -417,7 +421,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 
   <!-- candle with a ribbon -->
   <g data-at="candle" transform="translate(205 340)"><g transform="translate(-200 -340)">
-    <rect x="180" y="222" width="40" height="118" fill="transparent"/>
+    <path class="hit" d="M191 320V240L196 226H204L209 240V320Z"/>
     <ellipse cx="200" cy="340" rx="24" ry="5" fill="url(#contact)"/>
     <circle cx="200" cy="242" r="30" fill="url(#warm)" class="glow"/>
     <rect x="196" y="252" width="8" height="70" rx="2.5" fill="#F4DB95"/><rect x="196.6" y="253" width="2.2" height="68" rx="1" fill="#fff" opacity=".45"/>
@@ -431,7 +435,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
 
   <!-- flowers in a powder blue vase -->
   <g data-at="vase" transform="translate(293 340)"><g transform="translate(-306 -338)">
-    <rect x="270" y="150" width="74" height="188" fill="transparent"/>
+    <path class="hit" d="M296 276L270 186C266 164 284 146 306 144C330 146 346 180 341 204L317 276Z"/>
     <ellipse cx="306" cy="338" rx="34" ry="5" fill="url(#contact)"/>
     <g class="wob big"><g transform="translate(306 274)"><g class="sway-b" style="animation-duration:6s">
       <path class="branch" d="M0 0C-2-30-10-62-26-104" fill="none" stroke="#667A42" stroke-width="1.5"/>
@@ -449,7 +453,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <g data-at="can" transform="translate(240 340) scale(0.88)">
     <ellipse class="can-shadow" cx="1" rx="17" ry="3.5" fill="url(#contact)"/>
     <g id="can"><g class="can-wig">
-      <rect x="-20" y="-34" width="46" height="35" fill="transparent"/>
+      <path class="hit" d="M-17-14L-9-28H9L20-25L25-17L12-3V0H-12L-17-5Z"/>
       <g class="wob"><path d="M-9-16.500C-19-18-19-4-10-4" fill="none" stroke="#DDB557" stroke-width="2.200" stroke-linecap="round"/>
       <path d="M-7-20C-6-30 7-30 8-20" fill="none" stroke="#DDB557" stroke-width="2.200" stroke-linecap="round"/>
       <path d="M8-6L20-21" stroke="#DDB557" stroke-width="3.600" stroke-linecap="round"/><path d="M16.500-23.500L24-17.500" stroke="#F1CF7E" stroke-width="3.400" stroke-linecap="round"/>
@@ -459,7 +463,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   </g>
 
   <!-- hanging plant (phone and tablet) -->
-  <g data-at="hanging" transform="translate(199 362)"><g class="swing" style="--d:6.2s">
+  <g data-at="hanging" transform="translate(199 362)"><g class="swing" style="--d:6.2s"><path class="hit" d="M-5-3H5L21 32L25 60L23 94H10L6 72H-4L-12 84H-25L-22 34Z"/>
     <path d="M0-2L-16 36M0-2L16 36M0-2V34" fill="none" stroke="#E9DCC6" stroke-width="1.300"/><circle r="2.200" fill="#D9B98F"/>
     <g><use href="#heartleaf" transform="translate(-9 33) rotate(-55) scale(1.1)" fill="#64803F"/><use href="#heartleaf" transform="translate(9 33) rotate(50) scale(1.1)" fill="#738F48"/><use href="#heartleaf" transform="translate(0 33) rotate(-4) scale(1.2)" fill="#86A154"/><use href="#heartleaf" transform="translate(-13 34) rotate(-100) scale(0.95)" fill="#738F48"/><use href="#heartleaf" transform="translate(13 34) rotate(98) scale(0.95)" fill="#64803F"/><use href="#heartleaf" transform="translate(-4 34) rotate(-30) scale(0.95)" fill="#738F48"/><use href="#heartleaf" transform="translate(5 34) rotate(24) scale(0.95)" fill="#64803F"/></g>
     <path d="M-18 35H18C18 49 10 56 0 56C-10 56-18 49-18 35Z" fill="#FFFDF9"/><path d="M-17.300 41H17.300C16.800 44 16 46 14.800 48H-14.800C-16 46-16.800 44-17.300 41Z" fill="#F3D98F"/>
@@ -480,7 +484,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     <rect x="235" y="732" width="133" height="22" rx="2.5" fill="#E9AEB6"/><text class="t-sans" x="243.5" y="746.5" font-size="9" fill="#6B3440">collecting little moments</text>
     <rect x="245" y="718" width="114" height="14" rx="2" fill="#FFFDF9"/><path d="M247 722.5H355M247 727H355" stroke="#E5D6C6" stroke-width=".8"/>
     <g id="matcha" transform="translate(276 718) scale(1.15)">
-      <rect x="-16" y="-54" width="32" height="55" fill="transparent"/>
+      <path class="hit" d="M-15-42H15L11.500 0H-11.500Z"/>
       <g class="wob"><path d="M7-54L-3-20" stroke="#EBC76C" stroke-width="2.2" stroke-linecap="round"/>
       <path d="M-14-41H14L11-2C11-1 10 0 9 0H-9C-10 0-11-1-11-2Z" fill="#fff" opacity=".55"/>
       <g clip-path="url(#glass)"><g class="liquid"><path d="M-11.9-14H11.9L11-2C11-1 10 0 9 0H-9C-10 0-11-1-11-2Z" fill="#FFFBF3"/><path d="M-12.6-22H12.6L11.9-13C6-15-5-11-11.9-13Z" fill="#CFDBA8"/><path d="M-13.3-32H13.3L12.6-21C6-19-5-24-12.6-21Z" fill="#86A544"/></g></g>
@@ -491,7 +495,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     <path d="M311.500 715.500C309 711 312 705.500 317 703.500C321 698 339 698 343 703.500C348 705.500 351 711 348.500 715.500C346.500 717.600 341 716.800 330 716.800C319 716.800 313.500 717.600 311.500 715.500Z" fill="#E0AE72"/>
     <path d="M317 703.500C320 707 321 712 319.500 716.900M325 700C326.500 705 326.500 711 326 716.800M335 700C333.500 705 333.500 711 334 716.800M343 703.500C340 707 339 712 340.500 716.900" stroke="#BC8449" stroke-width="1.100" fill="none" stroke-linecap="round"/>
     <path d="M314 708.500C314.800 707.300 315.800 706.500 317 706M321.500 703.800C322.300 703.200 323 702.900 323.800 702.700M328.500 701.900H331.500M337.200 702.800C338 703 338.700 703.400 339.300 703.800" stroke="#F6DAAE" stroke-width="1.400" fill="none" stroke-linecap="round"/>
-    <rect id="croissant" x="306" y="684" width="50" height="36" fill="transparent"/>
+    <ellipse id="croissant" class="hit" cx="330" cy="709" rx="24" ry="12"/>
   </g></g></g></g>
 
   <!-- ============ the four links ============ -->
@@ -500,7 +504,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <a class="obj" href="https://www.instagram.com/gungtasya" target="_blank" rel="noopener me" aria-label="Instagram, @gungtasya" style="--i:0" data-name="instagram">
     <g data-at="ig" transform="translate(100 340)"><g transform="translate(-100 -339)">
       <ellipse cx="100" cy="339" rx="84" ry="6" fill="url(#contact)"/>
-      <rect x="22" y="164" width="162" height="176" fill="transparent"/>
+      <path class="hit" d="M16 175L119 167L126 274L184 279L191 300L184 340H28Z"/>
       <g class="lift"><g class="wig">
         <ellipse class="ring" cx="102" cy="250" rx="84" ry="88"/>
         <g transform="rotate(-4 80 338)">
@@ -523,7 +527,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         </g>
       </g></g>
     </g></g>
-    <g data-lbl="ig" transform="translate(100 340)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">my photo dump ↗︎</text><path class="uline" d="M-46.3 18.5H46.3"/></g></g>
+    <g data-lbl="ig" transform="translate(100 340)"><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">my photo dump ↗︎</text><path class="uline" d="M-46.3 18.5H46.3"/></g></g>
   </a>
 
   <!-- the wire from the phone to the edge of the shelf. It sits behind the phone, so the plug always stays in -->
@@ -536,7 +540,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <a class="obj" href="https://www.tiktok.com/@gung_tasya" target="_blank" rel="noopener me" aria-label="TikTok, @gung_tasya" style="--i:1" data-name="tiktok">
     <g data-at="tt" transform="translate(104 560)"><g transform="translate(-112 -560)">
       <ellipse cx="112" cy="560" rx="74" ry="6" fill="url(#contact)"/>
-      <rect x="46" y="425" width="136" height="136" fill="transparent"/>
+      <path class="hit" d="M52 440L115 434L126 552V560H62ZM142 536L143 506C146 494 154 484 162 484C174 488 180 504 174 536L168 560H147Z"/>
       <g fill="#E99AA8"><use class="mote" style="--d:4.5s;--dx:8px" href="#heart" x="132" y="452"/><use class="mote" style="--d:5.5s;--dl:-2s;--dx:14px" href="#heart" x="136" y="466"/></g>
       <g class="lift"><g class="wig">
         <ellipse class="ring" style="stroke:#FFFDF9" cx="112" cy="496" rx="78" ry="64"/>
@@ -562,13 +566,13 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         <path d="M144 533H172L168.5 559C168.3 560 167.5 560.5 166.5 560.5H149.5C148.5 560.5 147.7 560 147.5 559Z" fill="#F3D98F"/><rect x="142" y="530" width="32" height="6" rx="2.5" fill="#F9E8B8"/>
       </g></g>
     </g></g>
-    <g data-lbl="tt" transform="translate(104 560)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(-10.3 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">watch my videos ↗︎</text><path class="uline" d="M-48.7 18.5H48.7"/></g></g>
+    <g data-lbl="tt" transform="translate(104 560)"><g class="tag" transform="translate(-10.3 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">watch my videos ↗︎</text><path class="uline" d="M-48.7 18.5H48.7"/></g></g>
   </a>
 
   <!-- spotify: wired earphones, plugged into the phone and hanging off the shelf -->
   <a class="obj" href="https://open.spotify.com/user/gungtasya" target="_blank" rel="noopener me" aria-label="Spotify, gungtasya" style="--i:4" data-name="spotify">
     <g data-at="sp" transform="translate(31 560)">
-      <rect x="-26" y="2" width="56" height="106" fill="transparent"/>
+      <path class="hit" d="M-4 16H4V42L14 60V90H-15V56L-4 44Z"/>
       <g fill="#64803F"><g class="mote" style="--d:4.800s;--dx:-6px"><ellipse cx="-21.600" cy="58" rx="2.100" ry="1.600"/><ellipse cx="-15.600" cy="56.500" rx="2.100" ry="1.600"/><path d="M-19.800 58V49.500L-13.800 48V56.500" fill="none" stroke="#64803F" stroke-width="1.200" stroke-linejoin="round"/></g><g class="mote" style="--d:5.600s;--dl:-2.500s;--dx:8px"><ellipse cx="19.500" cy="66" rx="2.300" ry="1.700" transform="rotate(-18 19.500 66)"/><path d="M21.600 65.500V56.500C22 58.500 24.600 58.800 24.600 61.500" fill="none" stroke="#64803F" stroke-width="1.100" stroke-linecap="round"/></g></g>
       <g transform="translate(0 16)"><g class="lift"><g class="wig"><g class="swing" style="--d:4.800s"><g transform="translate(0 -16)">
         <ellipse class="ring" cx="0" cy="66" rx="24" ry="34"/>
@@ -581,7 +585,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         <g transform="translate(-8 62)"><path d="M-1.900 0H1.900V11H-1.900Z" fill="#FFFDF9" stroke="#D3BBAA" stroke-width=".8" stroke-linejoin="round"/><ellipse cx="-2.200" cy="13" rx="6" ry="5.300" fill="#FFFDF9" stroke="#D3BBAA" stroke-width=".8"/><ellipse cx="-5.200" cy="13.200" rx="1.700" ry="3" fill="#8C7468"/></g>
         <g transform="translate(8 71)"><path d="M-1.900 0H1.900V11H-1.900Z" fill="#FFFDF9" stroke="#D3BBAA" stroke-width=".8" stroke-linejoin="round"/><ellipse cx="2.200" cy="13" rx="6" ry="5.300" fill="#FFFDF9" stroke="#D3BBAA" stroke-width=".8"/><ellipse cx="5.200" cy="13.200" rx="1.700" ry="3" fill="#8C7468"/></g>
       </g></g></g></g></g>
-      <g transform="translate(3 90)"><g class="tag" transform="translate(13.0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">on repeat ↗︎</text><path class="uline" d="M-30.0 18.5H30.0"/></g></g>
+      <g transform="translate(3 90)"><g class="tag" transform="translate(13.0 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">on repeat ↗︎</text><path class="uline" d="M-30.0 18.5H30.0"/></g></g>
     </g>
   </a>
 
@@ -589,7 +593,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   <a class="obj" href="https://www.behance.net/gungtasya" target="_blank" rel="noopener me" aria-label="Behance, my art and design" style="--i:2" data-name="behance">
     <g data-at="be" transform="translate(302 560)"><g transform="translate(-298 -559)">
       <ellipse cx="298" cy="559" rx="76" ry="6" fill="url(#contact)"/>
-      <rect x="222" y="440" width="152" height="120" fill="transparent"/>
+      <path class="hit" d="M223 473L294 463L306 551L237 561ZM314 500L313 456L330 442H340L359 462L354 500L350 559H317Z"/>
       <g class="lift"><g class="wig">
         <ellipse class="ring" style="stroke:#FFFDF9" cx="298" cy="498" rx="82" ry="60"/>
         <g transform="rotate(-8 270 556)">
@@ -608,14 +612,14 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         <use href="#bloom" transform="translate(332 526) scale(1.250)" fill="#EFC765"/>
       </g></g>
     </g></g>
-    <g data-lbl="be" transform="translate(302 560)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(7.6 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">things i made ↗︎</text><path class="uline" d="M-39.9 18.5H39.9"/></g></g>
+    <g data-lbl="be" transform="translate(302 560)"><g class="tag" transform="translate(7.6 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">things i made ↗︎</text><path class="uline" d="M-39.9 18.5H39.9"/></g></g>
   </a>
 
   <!-- linkedin: laptop -->
   <a class="obj" href="https://www.linkedin.com/in/gungtasya" target="_blank" rel="noopener me" aria-label="LinkedIn" style="--i:3" data-name="linkedin">
     <g data-at="li" transform="translate(106 780)"><g transform="translate(-102 -777)">
       <ellipse cx="102" cy="777" rx="84" ry="6" fill="url(#contact)"/>
-      <rect x="26" y="680" width="152" height="97" fill="transparent"/>
+      <path class="hit" d="M40 684H164V767H177L172 777H32L27 767H40Z"/>
       <g class="lift"><g class="wig">
         <ellipse class="ring" cx="102" cy="728" rx="84" ry="50"/>
         <rect x="40" y="684" width="124" height="86" rx="7" fill="#FFFDF9" stroke="#E6CFC8"/>
@@ -626,13 +630,13 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         <path d="M27 768H177C177 773 173 777 168 777H36C31 777 27 773 27 768Z" fill="#F3E3DB"/><path d="M27 768H177V770H27Z" fill="#FFFDF9"/><path d="M88 768H116C116 771 114 772 112 772H92C90 772 88 771 88 768Z" fill="#DFC7BD"/>
       </g></g>
     </g></g>
-    <g data-lbl="li" transform="translate(106 780)"><rect x="-70" width="140" height="22" fill="transparent"/><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">the work me ↗︎</text><path class="uline" d="M-37 18.5H37"/></g></g>
+    <g data-lbl="li" transform="translate(106 780)"><g class="tag" transform="translate(0.0 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">the work me ↗︎</text><path class="uline" d="M-37 18.5H37"/></g></g>
   </a>
 
   <!-- pinterest: a little moodboard, pinned to the wall. 0,0 is the pin, it hangs from there -->
   <a class="obj" href="https://www.pinterest.com/gung_tasya/" target="_blank" rel="noopener me" aria-label="Pinterest, my pins" style="--i:5" data-name="pinterest">
     <g data-at="pi" transform="translate(288 373)">
-      <rect x="-34" y="-7" width="68" height="78" fill="transparent"/>
+      <path class="hit" d="M-29-6H28V52H-29Z"/>
       <g class="lift"><g class="wig">
         <ellipse class="ring" style="stroke:#FFFDF9" cx="0" cy="29" rx="40" ry="40"/>
         <g class="swing" style="--d:6.6s"><g transform="rotate(3)">
@@ -645,14 +649,14 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
         </g></g>
         <ellipse cx="1.500" cy="3" rx="4" ry="2.200" fill="#4C3732" opacity=".22"/><circle r="4.600" fill="#D4606E"/><circle cx="-1.400" cy="-1.500" r="1.300" fill="#FFFDF9" opacity=".75"/>
       </g></g>
-      <g data-lbl="pin" transform="translate(0 53)"><g class="tag" transform="translate(0 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">my pins ↗︎</text><path class="uline" d="M-25 18.5H25"/></g></g>
+      <g data-lbl="pin" transform="translate(0 53)"><g class="tag" transform="translate(0 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">my pins ↗︎</text><path class="uline" d="M-25 18.5H25"/></g></g>
     </g>
   </a>
 
   <!-- a poodle puppy, asleep on a cushion: tap it to pat it (see the script). 0,0 is the shelf -->
     <g data-at="gh" transform="translate(200 560)">
       <ellipse rx="27" ry="4" fill="url(#contact)"/>
-      <rect x="-26" y="-45" width="53" height="45" fill="transparent"/>
+      
       <g class="pup"><g>
         <rect x="-24" y="-7.500" width="49" height="7.500" rx="3.700" fill="#F2B6C3"/><path d="M-20-2.600H21" stroke="#FFFDF9" stroke-width="1" stroke-dasharray="2 2.400" stroke-linecap="round" opacity=".8"/>
         <g class="breathe">
@@ -678,12 +682,12 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     </g>
   <!-- github: the words under the puppy -->
   <a class="obj" href="https://github.com/gungtasya" target="_blank" rel="noopener me" aria-label="GitHub, bits and pieces" style="--i:6" data-name="github">
-    <g data-lbl="gh" transform="translate(200 560)"><ellipse class="ring" pointer-events="none" style="stroke:#FFFDF9" cy="-18" rx="31" ry="25"/><rect x="-46" width="94" height="26" fill="transparent"/><g class="tag" transform="translate(4.9 -1.1) scale(1.1)"><text class="lbl" y="15" text-anchor="middle">bits &amp; pieces ↗︎</text><path class="uline" d="M-39 18.5H39"/></g></g>
+    <g data-lbl="gh" transform="translate(200 560)"><ellipse class="ring" pointer-events="none" style="stroke:#FFFDF9" cy="-18" rx="31" ry="25"/><g class="tag" transform="translate(4.9 -1.1) scale(1.1)"><rect class="hit" x="-44" y="2" width="88" height="20"/><text class="lbl" y="15" text-anchor="middle">bits &amp; pieces ↗︎</text><path class="uline" d="M-39 18.5H39"/></g></g>
   </a>
 
   <!-- trailing plant -->
   <g data-at="pothos" transform="translate(367 340)">
-    <ellipse rx="24" ry="4" fill="url(#contact)"/>
+    <ellipse rx="24" ry="4" fill="url(#contact)"/><path class="hit" d="M-19-32H19L24 10L22 82H10L7 0H-3L-5 52H-20V-20Z"/>
     <g fill="#64803F"><use href="#heartleaf" transform="translate(-6 -24) rotate(-50) scale(1.1)"/><use href="#heartleaf" transform="translate(6 -24) rotate(45) scale(1.1)"/><use href="#heartleaf" transform="translate(0 -25) rotate(-8) scale(1.25)" fill="#7D994E"/><use href="#heartleaf" transform="translate(-9 -22) rotate(-95)" fill="#86A154"/></g>
     <path d="M-15-25H15L12-2C12-1 11 0 10 0H-10C-11 0-12-1-12-2Z" fill="#FFFDF9"/><path d="M-13.8-16H13.8L13.1-10.5H-13.1Z" fill="#F3D98F"/><path d="M-15-25H15" stroke="#EADBCB" stroke-width="1.5"/>
     <g class="swing" style="--d:7s">
@@ -779,7 +783,7 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     /* labels: the line under them is as long as the words. labelAt keeps one inside an edge: which side, where */
     $$('.tag').forEach(g=>{
       const k=g.closest('[data-lbl]')?.dataset.lbl||'sp', half=$('text',g).getComputedTextLength()/2;
-      $('.uline',g).setAttribute('d',`M${-half} 18.5H${half}`);
+      $('.uline',g).setAttribute('d',`M${-half} 18.5H${half}`);$('.hit',g).setAttribute('x',-half-4);$('.hit',g).setAttribute('width',half*2+8);
       let dx=0; const edge=(L.labelAt||{})[k];
       if(edge){const [x,,s]=L.at[k], own=k==='sp'?s:1, base=x+(k==='sp'?3*s:0), wide=half*L.label*own;dx=(edge[1]+(edge[0]==='left'?wide:-wide)-base)/own;}
       const z=L.label/(k==='pin'?L.at.pi[2]:1);   /* the pin label sits inside its drawing, keep it the size of the others */
@@ -1067,6 +1071,21 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
   addEventListener('resize',()=>{if(memo.open) strip.scrollLeft=now*step();});
   addEventListener('load',()=>setTimeout(makeCards,300));
 
+  /* a tap just next to something goes to whatever is closest, a tap further away does nothing */
+  const TAPS='.obj,.play,#croissant', slop=matchMedia('(pointer:coarse)').matches?[4,8]:[3,6];
+  const nearest=(x,y)=>{
+    for(const far of slop) for(let i=0;i<16;i++){
+      const hit=document.elementFromPoint(x+Math.cos(i*Math.PI/8)*far,y+Math.sin(i*Math.PI/8)*far)?.closest?.(TAPS);
+      if(hit) return hit;
+    }
+  };
+  svg.addEventListener('click',e=>{
+    if(!e.isTrusted||e.target.closest(TAPS)) return;
+    const hit=nearest(e.clientX,e.clientY); if(!hit) return;
+    if(hit.matches('.obj')) window.open(hit.getAttribute('href'),'_blank','noopener');
+    else hit.dispatchEvent(new MouseEvent('click',{bubbles:true}));
+  });
+
   /* secret: tap the croissant 5 times quickly and the books turn into a link.
      Nothing shows before that, and a refresh hides it again. */
   let taps=[];
@@ -1078,7 +1097,6 @@ body{-webkit-user-select:none;user-select:none;font-family:var(--sans);color:var
     const a=el('a',{class:'obj',target:'_blank',rel:'noopener','aria-label':'Portfolio','data-name':'portfolio',style:'--i:4',href:atob('aHR0cHM6Ly9wb3J0Zm9saW8uZ3VuZ3Rhc3lhLmNvbS8=')},svg);
     a.append(books);
     const lb=el('g',{'data-lbl':'books',class:'pop'},a);
-    el('rect',{x:-70,width:140,height:22,fill:'transparent'},lb);
     lb.append($('[data-lbl="li"] .tag').cloneNode(true));$('.lbl',lb).textContent='my portfolio ↗︎';
     last=''; arrange(); badge(a);
   });
